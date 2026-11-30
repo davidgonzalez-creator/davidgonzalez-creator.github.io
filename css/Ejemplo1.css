@@ -1,0 +1,38 @@
+/*
+div {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: -12px 6px 5px 0px grey;
+  
+}
+
+#div1 {
+  border-left: solid blue 2px;
+  border-top: dashed green 2px;
+  border-right: dotted red 2px;
+  border-bottom: solid black 2px;
+ 
+}
+
+#div2 {
+  border: solid teal 2px;
+  border-radius: 10px;
+}
+*/
+#contenedor2 {
+border: 2px solid red;
+display: inline-block;
+}
+.divmargin {
+width: 70px;
+height: 70px;
+margin: 25px;
+padding: 25px;
+border: 2px solid green;
+}
+span {
+background-color: blue;
+color: white;
+}
