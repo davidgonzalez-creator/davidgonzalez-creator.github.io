@@ -5,20 +5,26 @@
 text-align: right;
 font-style: italic;
 
-
+color:blue;
+font-size: large;
+font-family: 'Courier New';
 }
 #mayuscula{
 
 text-transform: uppercase;
 text-decoration: line-through;
-
+color: aquamarine;
+font-size: medium;
+font-family: 'Franklin Gothic Medium';
 
 }
 #diferente{
 
 font-family:'Courier New';
 font-size: 120%;
-
+color: antiquewhite;
+font-size: small;
+font-family: 'Gill Sans';
 
 }
 #sombra{
@@ -33,7 +39,7 @@ text-shadow: 4px 3px 5px green;
     align-items: center;
 
     justify-content: space-between;
-display:flex
+    display:flex
 
 
 }
@@ -44,6 +50,7 @@ display:flex
     width: 400px;
     height: 200px;
     border-radius: 10px;
+    display: inline;
 
 }
 #contenedor2{
@@ -52,7 +59,7 @@ display:flex
     width: 400px;
     height: 200px;
     border-radius: 10px;
-
+display: inline;
 }
 #contenedor3{
 
@@ -61,14 +68,99 @@ display:flex
     width: 400px;
     height: 200px;
     border-radius: 10px;
+display: inline;
+
+}
+.cuadro1 {
+text-decoration: underline;
+margin: 0;
+
+}
+.cuadro1 p{
+text-decoration: underline;
+margin: 0;
 
 
 }
+
+#caja1{
+
+ background-color: rgb(211, 19, 19);
+    width: 100px;
+    height: 50px;
+    display: inline-block;
+    vertical-align: top;
+    color: white;
+    
+}
+#caja2{
+
+ background-color: rgb(39, 126, 22);
+    width: 100px;
+    height: 50px;
+    display: inline-block;
+    vertical-align: top;
+    color: white;
+}
+#caja3{
+
+ background-color: rgb(21, 36, 170);
+    width: 100px;
+    height: 50px;
+    display: inline-block;
+    vertical-align: top;
+    color: white;
+}
+
+.cuadro2 {
+text-decoration: underline;
+margin: 0;
+
+}
+.cuadro2 p{
+text-decoration: underline;
+margin: 0;
+
+
+}
+
+#caja4{
+
+ background-color: rgb(211, 19, 19);
+    width: 100px;
+    height: 50px;
+    vertical-align: top;
+    color: white;
+    
+}
+#caja5{
+
+ background-color: rgb(39, 126, 22);
+    width: 100px;
+    height: 50px;
+    vertical-align: top;
+    color: white;
+    
+}
+#caja6{
+
+ background-color: rgb(21, 36, 170);
+    width: 100px;
+    height: 50px;
+    display: inline-block;
+    vertical-align: top;
+    color: white;
+    
+}
+#cuadro3{
+
+color: white;
+
+
+}
+
 .titulo1{
+
  text-align: left
-
-
-
-
 
 }
