@@ -1,0 +1,83 @@
+
+
+#primer{
+
+text-align: right;
+font-style: italic;
+
+
+}
+#mayuscula{
+
+text-transform: uppercase;
+text-decoration: line-through;
+
+
+}
+#diferente{
+
+font-family:'Courier New';
+font-size: 120%;
+
+
+
+
+}
+#sombra{
+
+font-weight: bold;
+text-shadow: 4px 3px 5px green;
+
+
+}
+#contenedor{
+    margin-top: 5px;
+    align-items: center;
+
+    justify-content: space-between;
+display:flex
+
+
+
+
+}
+
+#contenedor1{
+
+background-color: rgb(191, 238, 121);
+
+padding-top: 50px;
+padding-right: 100px;
+padding-left: 100px;
+margin-inline-end: 0%;
+border-radius: 10px;
+
+}
+#contenedor2{
+
+background-color: rgb(181, 220, 247);
+padding-top: 20px;
+padding-right: 100px;
+padding-left: 100px;
+margin-inline-end: 0%;
+border-radius: 10px;
+
+}
+#contenedor3{
+
+background-color: rgb(229, 166, 241);
+padding-top: 35px;
+padding-right: 100px;
+padding-left: 100px;
+margin-inline-end: 0%;
+border-radius: 10px;
+
+}
+.titulo1{
+text-align: left;
+
+
+
+
+
+}
