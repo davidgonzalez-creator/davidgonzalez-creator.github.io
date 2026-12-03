@@ -38,8 +38,6 @@ text-shadow: 4px 3px 5px green;
 
     justify-content: space-between;
     display:flex
-
-
 }
 
 #contenedor1{
@@ -61,7 +59,6 @@ text-shadow: 4px 3px 5px green;
 }
 #contenedor3{
 
-
  background-color: rgb(245, 177, 245);
     width: 400px;
     height: 200px;
@@ -69,7 +66,6 @@ text-shadow: 4px 3px 5px green;
     display: inline;
 
 }
-
 
 #caja1{
 
@@ -102,16 +98,13 @@ text-shadow: 4px 3px 5px green;
     display: inline-block;
     vertical-align: top;
 }
-
-
 #caja4{
 
  background-color: rgb(211, 19, 19);
     width: 100px;
     height: 50px;
     vertical-align: top;
-    color: white;
-    
+    color: white;  
 }
 #caja5{
 
@@ -132,12 +125,9 @@ text-shadow: 4px 3px 5px green;
     color: white;
     
 }
-
-
 .titulo1{
 
  text-align: left
-
 }
 
 #cuadro3 p{
