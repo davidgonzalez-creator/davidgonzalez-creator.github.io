@@ -36,7 +36,7 @@ text-shadow: 4px 3px 5px green;
     margin-top: 5px;
     align-items: center;
 
-    justify-content: space-between;
+    justify-content: flex-start;
     display:flex
 }
 
@@ -69,6 +69,7 @@ text-shadow: 4px 3px 5px green;
     height: 200px;
     border-radius: 10px;
     display: inline;
+    position:static
 
 }
 
