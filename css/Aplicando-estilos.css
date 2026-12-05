@@ -42,13 +42,14 @@ text-shadow: 4px 3px 5px green;
 
 #contenedor1{
 
-  
+    
     width: 400px;
     height: 200px;
     border-radius: 10px;
     display: inline;
     background-position: left;
     background-image: url("../img/campo.png")
+    
     
 
 }
@@ -59,6 +60,7 @@ text-shadow: 4px 3px 5px green;
     height: 200px;
     border-radius: 10px;
     display: inline;
+    position:static
 }
 #contenedor3{
 
