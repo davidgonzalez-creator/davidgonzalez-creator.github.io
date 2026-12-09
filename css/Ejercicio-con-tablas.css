@@ -1,6 +1,15 @@
+#t1{
+    border: 2px solid black;
+    margin: auto;
+    width: 400px;
+    height: 80px;
+    margin-top: 20px;
+    
+}   
+
 #t2{
 
-    border: 2px solid black;
+    border: 2px solid red;
     margin: auto;
     width: 400px;
     height: 80px;
@@ -9,21 +18,21 @@
 }
 
 #td1, #td2, #td3, #td4, #td5, #td6 {
-    border: 1px solid black;
+    border: 1px solid blue;
   
     width: 130px;
     height: 35px;
     padding-left: 10px;
     
-
 }
+
 #td1,#td4{
     width: 75px;
 }
 
 #t3{
 
-   border: 2px solid black;
+   border: 2px solid blue;
     margin: auto;
     width: 400px;
     margin-top: 20px;
@@ -32,7 +41,7 @@
 }
 
 .celda{
-    border: 1px solid black;
+    border: 1px solid red;
     width: 130px;
     height: 35px;
     padding-left: 10px;
