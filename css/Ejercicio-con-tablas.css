@@ -36,6 +36,7 @@
     width: 130px;
     height: 35px;
     padding-left: 10px;
+    box-sizing: border-box;
     flex: 1;
     display: flex;
     align-items: center;
