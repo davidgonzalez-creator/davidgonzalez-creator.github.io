@@ -1,0 +1,53 @@
+#t2{
+
+    border: 2px solid black;
+    margin: auto;
+    width: 400px;
+    height: 80px;
+    margin-top: 20px;
+    
+}
+
+#td1, #td2, #td3, #td4, #td5, #td6 {
+    border: 1px solid black;
+  
+    width: 130px;
+    height: 35px;
+    padding-left: 10px;
+    
+
+}
+#td1,#td4{
+    width: 75px;
+}
+
+#t3{
+
+   border: 2px solid black;
+    margin: auto;
+    width: 400px;
+    margin-top: 20px;
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+.celda{
+    border: 1px solid black;
+    width: 130px;
+    height: 35px;
+    padding-left: 10px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.fila{
+   display: flex;
+    gap: 2px;
+    margin-bottom: 2px;
+}
+.celda:first-child {
+    flex: none;
+    width: 92px;
+}
+
