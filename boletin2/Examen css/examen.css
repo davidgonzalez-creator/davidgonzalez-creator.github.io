@@ -1,0 +1,74 @@
+body{
+margin: 0px;
+font-family: Arial, Helvetica;
+background-color: rgb(230, 248, 202);
+}
+
+.cabecera-apilada{
+
+display: flex;
+justify-content: center;
+
+}
+
+.identidad{
+margin-right: 5px;
+}
+
+a{
+font-weight: bold;
+text-decoration: none;
+margin: 5px;
+
+}
+
+.targeta-alumno{
+
+display: flex;
+justify-content: center;
+
+
+}
+
+.enlace-destacado{
+display: inline-block;
+width: 100%;
+border:solid 2px   aquamarine;
+border-radius: 5px;
+background-color: aqua;
+height: 30px;
+text-align: center;
+
+
+}
+
+.rejillas-modulo{
+display: flex;
+align-content: space-between;
+flex-wrap: wrap;
+border-radius: 5px;
+
+}
+
+.modulo{
+
+border:solid 2px green;
+width: 150px;
+background-color: aquamarine;
+border-radius: 5px;
+
+}
+
+.descripcion{
+font-style: italic;
+color: green;
+
+}
+
+.pie-izquierda{
+background-color: darkorange;
+text-align: left;
+width: 150px;
+border-radius: 5px;
+
+}
